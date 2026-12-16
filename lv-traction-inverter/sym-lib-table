@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "lv-inverter") (type "KiCad") (uri "${KIPRJMOD}/lv-inverter.kicad_sym") (options "") (descr ""))
+)

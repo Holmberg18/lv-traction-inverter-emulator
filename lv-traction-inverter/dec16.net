@@ -1,0 +1,1767 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\holmb\\Documents\\lv-traction-inverter-emulator\\lv-traction-inverter\\lv-traction-inverter.kicad_sch")
+		(date "2026-12-16T15:11:38")
+		(tool "Eeschema 10.0.4")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "lv-traction-inverter.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/Power Input/")
+			(tstamps "/7db08447-1dd8-449a-a0a1-8e0f519bde79/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "Power Input.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "3")
+			(name "/Nucleo+DRV8301/")
+			(tstamps "/93f425b7-9489-4dbc-9855-b459e1f0003a/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "Nucleo+DRV8301.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "4")
+			(name "/CAN Transceiver/")
+			(tstamps "/3f5318c2-8e5b-40e4-925f-e691e10b4f95/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "CAN Transceiver.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "5")
+			(name "/Encoder/")
+			(tstamps "/ae364cf2-99a4-45b6-a452-61d2e134bf8a/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "Encoder.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "100µF 25V")
+			(description "Polarized capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power Input")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power Input.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/Power Input/")
+				(tstamps "/7db08447-1dd8-449a-a0a1-8e0f519bde79/")
+			)
+			(tstamps "dbd9c8a0-55c7-4c6c-b171-af74071a8e15")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "100nF")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power Input")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power Input.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Power Input/")
+				(tstamps "/7db08447-1dd8-449a-a0a1-8e0f519bde79/")
+			)
+			(tstamps "38fee695-0abf-4294-ae17-c3ab14c40528")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "D_TVS")
+			(description "Bidirectional transient-voltage-suppression diode")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Bidirectional transient-voltage-suppression diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "D_TVS")
+				(description "Bidirectional transient-voltage-suppression diode")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power Input")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power Input.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode TVS thyrector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/Power Input/")
+				(tstamps "/7db08447-1dd8-449a-a0a1-8e0f519bde79/")
+			)
+			(tstamps "9a8882df-1c2c-433a-97b3-6491a3981038")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "D_Schottky")
+			(description "Schottky diode")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Schottky diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Schottky")
+				(description "Schottky diode")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power Input")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power Input.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode Schottky")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/Power Input/")
+				(tstamps "/7db08447-1dd8-449a-a0a1-8e0f519bde79/")
+			)
+			(tstamps "87b3f840-93cd-4de5-8d4f-5f063adaca36")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "LED")
+			(description "Light emitting diode")
+			(fields
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "1=K 2=A")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power Input")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power Input.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/Power Input/")
+				(tstamps "/7db08447-1dd8-449a-a0a1-8e0f519bde79/")
+			)
+			(tstamps "9a8388d9-83b0-4148-93ea-fa9715cd6c78")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "3A")
+			(description "Fuse")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Fuse")
+			)
+			(libsource
+				(lib "Device")
+				(part "Fuse")
+				(description "Fuse")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power Input")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power Input.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "fuse")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*Fuse*")
+			)
+			(sheetpath
+				(names "/Power Input/")
+				(tstamps "/7db08447-1dd8-449a-a0a1-8e0f519bde79/")
+			)
+			(tstamps "a39eaa63-103b-43f5-8d10-ec59794fab8f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "Barrel_Jack")
+			(description "DC Barrel Jack")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "DC Barrel Jack")
+			)
+			(libsource
+				(lib "Connector")
+				(part "Barrel_Jack")
+				(description "DC Barrel Jack")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power Input")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power Input.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "DC power barrel jack connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "BarrelJack*")
+			)
+			(sheetpath
+				(names "/Power Input/")
+				(tstamps "/7db08447-1dd8-449a-a0a1-8e0f519bde79/")
+			)
+			(tstamps "de07510d-66e0-4b49-8cf1-b8e7edd22c8b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "1k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power Input")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power Input.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Power Input/")
+				(tstamps "/7db08447-1dd8-449a-a0a1-8e0f519bde79/")
+			)
+			(tstamps "6387ccda-570f-4a97-b192-eca56ac09d26")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "E-STOP")
+			(description "Push button switch, push-to-open, generic, two pins")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, push-to-open, generic, two pins")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_Open")
+				(description "Push button switch, push-to-open, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power Input")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power Input.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-closed pushbutton push-button")
+			)
+			(sheetpath
+				(names "/Power Input/")
+				(tstamps "/7db08447-1dd8-449a-a0a1-8e0f519bde79/")
+			)
+			(tstamps "9bc0df08-1a1f-4d5f-8bf0-873b525384d5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "BOOSTXL-DRV8301")
+			(datasheet "https://www.ti.com/drv8301-boosterpack")
+			(description "This Booster Pack provides a complete 3-phase drive stage to evaluate motor applications")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://www.ti.com/drv8301-boosterpack")
+				(field
+					(name "Description") "This Booster Pack provides a complete 3-phase drive stage to evaluate motor applications")
+			)
+			(libsource
+				(lib "lv-inverter")
+				(part "BOOSTXL-DRV8301")
+				(description "This Booster Pack provides a complete 3-phase drive stage to evaluate motor applications")
+			)
+			(property
+				(name "Sheetname")
+				(value "Nucleo+DRV8301")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Nucleo+DRV8301.kicad_sch")
+			)
+			(sheetpath
+				(names "/Nucleo+DRV8301/")
+				(tstamps "/93f425b7-9489-4dbc-9855-b459e1f0003a/")
+			)
+			(tstamps "2dd07f50-475a-4337-9955-57c8a57abb9d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "25")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector")
+			(part "Barrel_Jack")
+			(description "DC Barrel Jack")
+			(footprints
+				(fp "BarrelJack*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Barrel_Jack")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "DC Barrel Jack")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C_Polarized")
+			(description "Polarized capacitor")
+			(footprints
+				(fp "CP_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_Polarized")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D_Schottky")
+			(description "Schottky diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_Schottky")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Schottky diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D_TVS")
+			(description "Bidirectional transient-voltage-suppression diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_TVS")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Bidirectional transient-voltage-suppression diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "Fuse")
+			(description "Fuse")
+			(footprints
+				(fp "*Fuse*")
+			)
+			(fields
+				(field
+					(name "Reference") "F")
+				(field
+					(name "Value") "Fuse")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Fuse")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Switch")
+			(part "SW_Push_Open")
+			(description "Push button switch, push-to-open, generic, two pins")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push_Open")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, push-to-open, generic, two pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "lv-inverter")
+			(part "BOOSTXL-DRV8301")
+			(description "This Booster Pack provides a complete 3-phase drive stage to evaluate motor applications")
+			(docs "https://www.ti.com/drv8301-boosterpack")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "BOOSTXL-DRV8301")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://www.ti.com/drv8301-boosterpack")
+				(field
+					(name "Description") "This Booster Pack provides a complete 3-phase drive stage to evaluate motor applications")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "PWM_AH")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "PWM_AL")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "PWM_BH")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "PWM_BL")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "PWM_CH")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "PWM_CL")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "SCS")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "SCLK")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "SDI")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "EN_GATE")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "DC_CAL")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "3V3")
+					(type "power_out")
+				)
+				(pin
+					(num "13")
+					(name "nFAULT")
+					(type "output")
+				)
+				(pin
+					(num "14")
+					(name "nOCTW")
+					(type "output")
+				)
+				(pin
+					(num "15")
+					(name "SDO")
+					(type "output")
+				)
+				(pin
+					(num "16")
+					(name "IA_FB")
+					(type "output")
+				)
+				(pin
+					(num "17")
+					(name "IB_FB")
+					(type "output")
+				)
+				(pin
+					(num "18")
+					(name "IC_FB")
+					(type "output")
+				)
+				(pin
+					(num "19")
+					(name "DC_V_FB")
+					(type "output")
+				)
+				(pin
+					(num "20")
+					(name "VA_FB")
+					(type "output")
+				)
+				(pin
+					(num "21")
+					(name "VB_FB")
+					(type "output")
+				)
+				(pin
+					(num "22")
+					(name "VC_FB")
+					(type "output")
+				)
+				(pin
+					(num "23")
+					(name "MOTOR_A")
+					(type "passive")
+				)
+				(pin
+					(num "24")
+					(name "MOTOR_B")
+					(type "passive")
+				)
+				(pin
+					(num "25")
+					(name "MOTOR_C")
+					(type "passive")
+				)
+				(pin
+					(num "26")
+					(name "PVDD")
+					(type "power_in")
+				)
+				(pin
+					(num "27")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Switch")
+			(uri "${KICAD10_SYMBOL_DIR}/Switch.kicad_sym")
+		)
+		(library
+			(logical "lv-inverter")
+			(uri "${KIPRJMOD}/lv-inverter.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/Nucleo+DRV8301/VBUS_12V")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "26")
+				(pinfunction "PVDD_26")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "A1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "27")
+				(pinfunction "GND_27")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "Net-(D1-A2)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "Net-(D2-A)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "Net-(D2-K)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "Net-(D3-A)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "unconnected-(U1-3V3-Pad12)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "3V3_12")
+				(pintype "power_out+no_connect")
+			)
+		)
+		(net
+			(code "8")
+			(name "unconnected-(U1-DC_CAL-Pad11)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "DC_CAL_11")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "9")
+			(name "unconnected-(U1-DC_V_FB-Pad19)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "19")
+				(pinfunction "DC_V_FB_19")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "10")
+			(name "unconnected-(U1-EN_GATE-Pad10)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "EN_GATE_10")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "11")
+			(name "unconnected-(U1-IA_FB-Pad16)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "IA_FB_16")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "12")
+			(name "unconnected-(U1-IB_FB-Pad17)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "17")
+				(pinfunction "IB_FB_17")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "13")
+			(name "unconnected-(U1-IC_FB-Pad18)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "18")
+				(pinfunction "IC_FB_18")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "14")
+			(name "unconnected-(U1-MOTOR_A-Pad23)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "23")
+				(pinfunction "MOTOR_A_23")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "15")
+			(name "unconnected-(U1-MOTOR_B-Pad24)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "24")
+				(pinfunction "MOTOR_B_24")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "16")
+			(name "unconnected-(U1-MOTOR_C-Pad25)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "25")
+				(pinfunction "MOTOR_C_25")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "17")
+			(name "unconnected-(U1-PWM_AH-Pad1)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "PWM_AH_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "18")
+			(name "unconnected-(U1-PWM_AL-Pad2)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "PWM_AL_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "19")
+			(name "unconnected-(U1-PWM_BH-Pad3)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "PWM_BH_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "20")
+			(name "unconnected-(U1-PWM_BL-Pad4)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "PWM_BL_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "21")
+			(name "unconnected-(U1-PWM_CH-Pad5)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "PWM_CH_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "22")
+			(name "unconnected-(U1-PWM_CL-Pad6)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "PWM_CL_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "23")
+			(name "unconnected-(U1-SCLK-Pad8)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "SCLK_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "24")
+			(name "unconnected-(U1-SCS-Pad7)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "SCS_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "25")
+			(name "unconnected-(U1-SDI-Pad9)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "SDI_9")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "26")
+			(name "unconnected-(U1-SDO-Pad15)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "SDO_15")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "27")
+			(name "unconnected-(U1-VA_FB-Pad20)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "20")
+				(pinfunction "VA_FB_20")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "28")
+			(name "unconnected-(U1-VB_FB-Pad21)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "21")
+				(pinfunction "VB_FB_21")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "29")
+			(name "unconnected-(U1-VC_FB-Pad22)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "22")
+				(pinfunction "VC_FB_22")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "30")
+			(name "unconnected-(U1-nFAULT-Pad13)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "nFAULT_13")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "31")
+			(name "unconnected-(U1-nOCTW-Pad14)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "nOCTW_14")
+				(pintype "output")
+			)
+		)
+	)
+)

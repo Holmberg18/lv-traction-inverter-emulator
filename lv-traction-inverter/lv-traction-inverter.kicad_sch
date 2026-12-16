@@ -1,0 +1,229 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f2556b8e-650b-4d7b-b0db-f11d0238ade2")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 64.77 36.83) (xy 88.9 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2fa6ebc-5e33-4be7-a76b-63da5efb0432")
+	)
+	(sheet
+		(at 213.36 24.13)
+		(size 53.34 66.04)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3f5318c2-8e5b-40e4-925f-e691e10b4f95")
+		(property "Sheetname" "CAN Transceiver"
+			(at 213.36 23.4184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CAN Transceiver.kicad_sch"
+			(at 213.36 90.7546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "lv-traction-inverter"
+				(path "/f2556b8e-650b-4d7b-b0db-f11d0238ade2"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 30.48)
+		(size 36.83 46.99)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 152 233 1)
+		)
+		(uuid "7db08447-1dd8-449a-a0a1-8e0f519bde79")
+		(property "Sheetname" "Power Input"
+			(at 27.94 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power Input.kicad_sch"
+			(at 27.94 78.0546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VBUS_12V" output
+			(at 64.77 36.83 0)
+			(uuid "de63c3d0-b603-4ba3-86b5-2954f182cb8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "lv-traction-inverter"
+				(path "/f2556b8e-650b-4d7b-b0db-f11d0238ade2"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 88.9 30.48)
+		(size 36.83 46.99)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 145 183 255 1)
+		)
+		(uuid "93f425b7-9489-4dbc-9855-b459e1f0003a")
+		(property "Sheetname" "Nucleo+DRV8301"
+			(at 88.9 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Nucleo+DRV8301.kicad_sch"
+			(at 88.9 78.0546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VBUS_12V" input
+			(at 88.9 36.83 180)
+			(uuid "268b5558-b1f3-4ff1-8991-56db57b42b7c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "lv-traction-inverter"
+				(path "/f2556b8e-650b-4d7b-b0db-f11d0238ade2"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 151.13 24.13)
+		(size 52.07 66.04)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ae364cf2-99a4-45b6-a452-61d2e134bf8a")
+		(property "Sheetname" "Encoder"
+			(at 151.13 23.4184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Encoder.kicad_sch"
+			(at 151.13 90.7546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "lv-traction-inverter"
+				(path "/f2556b8e-650b-4d7b-b0db-f11d0238ade2"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
