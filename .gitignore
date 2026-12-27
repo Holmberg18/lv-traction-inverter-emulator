@@ -1,0 +1,8 @@
+.history
+.netlists
+*.lck
+*.rpt
+*.net
+fp-info-cache
+*-backups/
+.history/

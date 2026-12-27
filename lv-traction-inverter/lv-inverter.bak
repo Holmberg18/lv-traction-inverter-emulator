@@ -724,6 +724,24 @@
 					)
 				)
 			)
+			(pin power_out line
+				(at -17.78 7.62 0)
+				(length 5.08)
+				(name "+5V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "CN7-18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin power_in line
 				(at 0 -30.48 90)
 				(length 5.08)
